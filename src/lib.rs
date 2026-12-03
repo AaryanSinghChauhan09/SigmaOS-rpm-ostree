@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-rpm-ostree: rpm ostree component model.
 //!
 //! Real implementation: ostrees, events, validation, deterministic storage.
