@@ -1,6 +1,6 @@
 ---
 name: sigmaos-rpm-ostree-maintenance
-description: Maintain SigmaOS-rpm-ostree (system): rpm-ostree component
+description: "Maintain SigmaOS-rpm-ostree (system): rpm-ostree component"
 ---
 
 # SigmaOS-rpm-ostree Maintenance & Parity Skill
