@@ -3,7 +3,7 @@ name = "SigmaOS-rpm-ostree"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "rpm-ostree component"
+description = "rpm-ostree — ostree deployment model + backend dispatch"
 upstream = []
 
 [contract]
