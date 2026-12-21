@@ -7,7 +7,7 @@ description = "rpm-ostree — ostree deployment model + backend dispatch"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-rpm-ostree"]
 depends_on = []
 
 [maturity]
