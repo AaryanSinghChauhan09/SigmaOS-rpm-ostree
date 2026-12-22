@@ -4,7 +4,7 @@ rpm-ostree component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-rpm-ostree`
 - **Maturity:** Implemented
 - **Language:** rust
 
