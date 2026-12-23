@@ -1,6 +1,6 @@
 # SigmaOS-rpm-ostree
 
-- **Description:** rpm-ostree — ostree deployment model + backend dispatch
+- **Description:** Ostree deployment model + backend dispatch
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~316 non-empty LOC
 - **Tests:** `tests/` present

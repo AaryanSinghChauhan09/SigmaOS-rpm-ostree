@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** rpm-ostree — ostree deployment model + backend dispatch
+- **Description:** Ostree deployment model + backend dispatch
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-rpm-ostree` · Version `0.1.0` · Kind `declarative_config` · Category `Declarative Config`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
