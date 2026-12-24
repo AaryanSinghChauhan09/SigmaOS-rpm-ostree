@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-rpm-ostree
-- **Description:** rpm-ostree — ostree deployment model + backend dispatch
+- **Description:** Ostree deployment model + backend dispatch
 - **Implementation:** Rust — 3 source file(s), ~326 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
-- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
-- **Working tree:** clean
+- **Last commit:** skills: add 10-distro parity benchmarks (2026-12-24)
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
